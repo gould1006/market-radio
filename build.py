@@ -1,6 +1,6 @@
 """台本（episodes/YYYY-MM-DD.json）から音声とポッドキャストのフィードを作る。
 
-音声：英語1文 → 日本語1文の順に読み上げ、最後に今日の単語と前日の単語の復習。
+音声：英語1文 → 日本語1文の順にニュース → 今日の単語 → ニュースを英語だけでもう一度 → 前日の単語の復習。
 出力：docs/episodes/YYYY-MM-DD.mp3、docs/feed.xml、docs/index.html
 """
 from __future__ import annotations
@@ -60,8 +60,13 @@ def plan(ep: dict, prev: dict | None) -> list[tuple[str, str] | float]:
     for v in ep["vocab"]:
         seq += [("en", v["en"]), GAP_WORD, ("ja", v["ja"]), GAP_SHORT, ("en", v["example_en"]), GAP_SHORT,
                 ("ja", v["example_ja"]), GAP_PAIR]
+    seq += [("en", "Now, let's listen to today's news again, in English only."),
+            ("ja", "最後に、今日のニュースを英語だけでもう一度聴きます。"), GAP_PAIR]
+    for s in ep["segments"]:
+        seq += [("en", s["en"]), GAP_SHORT]
+    seq.append(GAP_PAIR)
     if prev and prev.get("vocab"):
-        seq += [("en", "And a quick review from yesterday."), ("ja", "最後に、昨日の単語の復習です。"), GAP_PAIR]
+        seq += [("en", "And a quick review from yesterday."), ("ja", "昨日の単語の復習です。"), GAP_PAIR]
         for v in prev["vocab"]:
             seq += [("en", v["en"]), GAP_WORD, ("ja", v["ja"]), GAP_PAIR]
     seq += [("en", "That's all for today. Have a good day."), ("ja", "今日はここまで。いってらっしゃい。")]

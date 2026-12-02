@@ -1,0 +1,155 @@
+{
+ "date": "2026-12-02",
+ "date_en": "Wednesday, December 2nd",
+ "date_ja": "12月2日、水曜日",
+ "title_ja": "ハイテク株が反発、12月は好スタート",
+ "summary_ja": "米国株は12月初日にハイテク株主導で反発。S&P500は約0.8％高、ナスダックは約1.3％高。強い経済統計で長期金利は5％近くまで上昇したが、恐怖指数VIXは19前後に低下。次の焦点は12月9日のFRBの金利決定。",
+ "segments": [
+  {
+   "en": "U.S. stocks started December on a strong note.",
+   "ja": "アメリカの株は、12月を力強くスタートしました。"
+  },
+  {
+   "en": "November was a hard month, so many investors were happy to see a rebound.",
+   "ja": "11月は厳しい月だったので、多くの投資家が反発を歓迎しました。"
+  },
+  {
+   "en": "The S&P 500 rose about 0.8 percent and closed near 7,400.",
+   "ja": "S&P500は約0.8％上がり、7,400近くで取引を終えました。"
+  },
+  {
+   "en": "The Nasdaq did even better. It gained about 1.3 percent.",
+   "ja": "ナスダックはさらに好調で、約1.3％上がりました。"
+  },
+  {
+   "en": "The Dow moved up only a little, about 0.2 percent.",
+   "ja": "ダウは小幅な上昇で、約0.2％でした。"
+  },
+  {
+   "en": "So the big story was technology.",
+   "ja": "つまり、一番の話題はハイテク株でした。"
+  },
+  {
+   "en": "Chip makers and AI companies led the market higher.",
+   "ja": "半導体メーカーとAI関連企業が、相場を押し上げました。"
+  },
+  {
+   "en": "Investors bought back shares they had sold in November.",
+   "ja": "投資家は、11月に売った株を買い戻しました。"
+  },
+  {
+   "en": "There was also good news about the economy.",
+   "ja": "経済についても良いニュースがありました。"
+  },
+  {
+   "en": "New data showed that factories were busier than expected.",
+   "ja": "新しい統計で、工場の活動が予想より活発だと分かりました。"
+  },
+  {
+   "en": "Data on jobs was also solid.",
+   "ja": "雇用の統計も底堅い内容でした。"
+  },
+  {
+   "en": "But strong data can push interest rates up.",
+   "ja": "ただ、強い統計は金利を押し上げることがあります。"
+  },
+  {
+   "en": "And that is what happened in the bond market.",
+   "ja": "そして、債券市場ではまさにそれが起きました。"
+  },
+  {
+   "en": "The 10-year Treasury yield moved close to 5 percent during the day.",
+   "ja": "米10年国債の利回りは、日中に5％近くまで上がりました。"
+  },
+  {
+   "en": "High yields can be a problem for stocks, because bonds become more attractive.",
+   "ja": "利回りが高いと株にとっては逆風になり得ます。債券の魅力が増すからです。"
+  },
+  {
+   "en": "Still, fear in the market went down.",
+   "ja": "それでも、市場の不安は和らぎました。"
+  },
+  {
+   "en": "The VIX, often called the fear index, fell to around 19.",
+   "ja": "「恐怖指数」と呼ばれるVIXは、19前後まで下がりました。"
+  },
+  {
+   "en": "A reading below 20 usually means investors feel calmer.",
+   "ja": "20を下回ると、ふつうは投資家が落ち着いていることを示します。"
+  },
+  {
+   "en": "Some traders also watched the 200-day moving average on the S&P 500.",
+   "ja": "S&P500の200日移動平均線に注目したトレーダーもいました。"
+  },
+  {
+   "en": "The index tested that line in the morning and then bounced back.",
+   "ja": "指数は朝にその線を試し、その後は持ち直しました。"
+  },
+  {
+   "en": "Now everyone is looking ahead to the Federal Reserve.",
+   "ja": "いま、みんなが注目しているのはFRBです。"
+  },
+  {
+   "en": "The Fed will announce its next rate decision on December 9.",
+   "ja": "FRBは12月9日に次の金利の決定を発表します。"
+  },
+  {
+   "en": "For Japan, the key question today is simple.",
+   "ja": "日本にとって、今日の大事な問いはシンプルです。"
+  },
+  {
+   "en": "Will the tech rebound in New York carry over to Tokyo?",
+   "ja": "ニューヨークのハイテク株の反発が、東京にも広がるかどうかです。"
+  }
+ ],
+ "vocab": [
+  {
+   "en": "rebound",
+   "ja": "反発",
+   "example_en": "Stocks staged a rebound after a bad month.",
+   "example_ja": "株は悪い月のあと反発した。"
+  },
+  {
+   "en": "chip maker",
+   "ja": "半導体メーカー",
+   "example_en": "Chip makers led the market higher.",
+   "example_ja": "半導体メーカーが相場を押し上げた。"
+  },
+  {
+   "en": "manufacturing data",
+   "ja": "製造業の統計",
+   "example_en": "Manufacturing data was better than expected.",
+   "example_ja": "製造業の統計は予想より良かった。"
+  },
+  {
+   "en": "Treasury yield",
+   "ja": "米国債の利回り",
+   "example_en": "The Treasury yield rose close to five percent.",
+   "example_ja": "米国債の利回りは5％近くまで上がった。"
+  },
+  {
+   "en": "fear index",
+   "ja": "恐怖指数",
+   "example_en": "The fear index fell below twenty.",
+   "example_ja": "恐怖指数は20を下回った。"
+  },
+  {
+   "en": "moving average",
+   "ja": "移動平均線",
+   "example_en": "The index bounced off its moving average.",
+   "example_ja": "指数は移動平均線で跳ね返った。"
+  },
+  {
+   "en": "rate decision",
+   "ja": "金利の決定",
+   "example_en": "Investors are waiting for the Fed's rate decision.",
+   "example_ja": "投資家はFRBの金利の決定を待っている。"
+  }
+ ],
+ "sources": [
+  "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/",
+  "https://stockmarketwatch.com/digest/2026-12-01",
+  "https://investrade.com/market-review-december-01-2026/",
+  "https://247wallst.com/cards/money-went-back-into-tech-to-start-december-the-nasdaq-adde-gspc-market-bell-01m8spsa1jb0336mm5955st2tv"
+ ]
+}
