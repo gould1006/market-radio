@@ -15,6 +15,7 @@
   "title_ja": "短いタイトル", "summary_ja": "2〜3文の要約",
   "segments": [{"en": "English sentence.", "ja": "日本語訳。"}],
   "vocab": [{"en": "word", "ja": "意味", "example_en": "Example.", "example_ja": "例文訳。"}],
+  "practice": [{"q_en": "Question?", "hint_ja": "ヒント", "answer_en": "Model answer.", "answer_ja": "訳。"}],
   "sources": ["https://..."]
 }
 ```

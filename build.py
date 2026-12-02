@@ -1,6 +1,7 @@
 """台本（episodes/YYYY-MM-DD.json）から音声とポッドキャストのフィードを作る。
 
-音声：英語1文 → 日本語1文の順にニュース → 今日の単語 → ニュースを英語だけでもう一度 → 前日の単語の復習。
+音声：英語1文 → 日本語1文の順にニュース → 今日の単語 → あなたの番（質問に英語で答える→お手本をまねる）
+→ ニュースを英語だけでもう一度 → 前日の単語の復習。
 出力：docs/episodes/YYYY-MM-DD.mp3、docs/feed.xml、docs/index.html
 """
 from __future__ import annotations
@@ -23,6 +24,7 @@ VOICE_EN = "en-US-AndrewNeural"
 VOICE_JA = "ja-JP-NanamiNeural"
 RATE_EN = "-10%"
 GAP_SHORT, GAP_PAIR, GAP_WORD = 0.5, 1.0, 1.6
+GAP_THINK, GAP_SHADOW = 7.0, 4.0  # 自分で答える時間、まねして言う時間
 
 
 async def _tts(text: str, voice: str, rate: str, path: Path) -> None:
@@ -60,6 +62,13 @@ def plan(ep: dict, prev: dict | None) -> list[tuple[str, str] | float]:
     for v in ep["vocab"]:
         seq += [("en", v["en"]), GAP_WORD, ("ja", v["ja"]), GAP_SHORT, ("en", v["example_en"]), GAP_SHORT,
                 ("ja", v["example_ja"]), GAP_PAIR]
+    if ep.get("practice"):
+        seq += [("en", "Your turn. Answer each question in English. Just say it quietly, or in your head."),
+                ("ja", "あなたの番です。英語で答えてください。小声でも、頭の中でもかまいません。"), GAP_PAIR]
+        for q in ep["practice"]:
+            seq += [("en", q["q_en"]), GAP_SHORT, ("ja", "ヒント。" + q["hint_ja"]), GAP_THINK,
+                    ("en", "Here is one way to say it."), ("en", q["answer_en"]), GAP_SHADOW,
+                    ("en", q["answer_en"]), GAP_SHADOW, ("ja", q["answer_ja"]), GAP_PAIR]
     seq += [("en", "Now, let's listen to today's news again, in English only."),
             ("ja", "最後に、今日のニュースを英語だけでもう一度聴きます。"), GAP_PAIR]
     for s in ep["segments"]:

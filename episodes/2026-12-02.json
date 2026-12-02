@@ -151,5 +151,25 @@
   "https://stockmarketwatch.com/digest/2026-12-01",
   "https://investrade.com/market-review-december-01-2026/",
   "https://247wallst.com/cards/money-went-back-into-tech-to-start-december-the-nasdaq-adde-gspc-market-bell-01m8spsa1jb0336mm5955st2tv"
+ ],
+ "practice": [
+  {
+   "q_en": "How did U.S. stocks start December?",
+   "hint_ja": "「力強く始まった」と答える。",
+   "answer_en": "They started December on a strong note.",
+   "answer_ja": "12月を力強くスタートしました。"
+  },
+  {
+   "q_en": "Which stocks led the market higher?",
+   "hint_ja": "半導体とAIの会社。",
+   "answer_en": "Chip makers and AI companies led the market higher.",
+   "answer_ja": "半導体メーカーとAI関連企業が相場を押し上げました。"
+  },
+  {
+   "q_en": "What are investors waiting for next?",
+   "hint_ja": "12月9日のFRBの金利の決定。",
+   "answer_en": "They are waiting for the Fed's rate decision on December 9.",
+   "answer_ja": "12月9日のFRBの金利の決定を待っています。"
+  }
  ]
 }
