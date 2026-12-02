@@ -1,0 +1,46 @@
+name: build
+
+on:
+  push:
+    paths:
+      - "episodes/**"
+      - "build.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: market-radio
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q edge-tts==7.4.2
+      - run: python build.py
+      - name: 音声とフィードを保存
+        run: |
+          git config user.name "market-radio-bot"
+          git config user.email "market-radio-bot@users.noreply.github.com"
+          git add -A docs
+          git diff --cached --quiet || git commit -m "build: $(date -u +%F)"
+          git pull --rebase -q
+          git push
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - uses: actions/deploy-pages@v4
