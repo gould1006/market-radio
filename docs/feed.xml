@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+  <title>Market Radio（英語×日本語）</title>
+  <link>https://gould1006.github.io/market-radio/</link>
+  <language>ja</language>
+  <description>毎朝10分。前日の市況をやさしい英語と日本語で交互に。最後に今日の単語と前日の復習。</description>
+  <itunes:author>Market Radio</itunes:author>
+  <itunes:image href="https://gould1006.github.io/market-radio/cover.png"/>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:category text="Business"/>
+  <item>
+    <title>2026-12-02 ハイテク株が反発、12月は好スタート</title>
+    <description>米国株は12月初日にハイテク株主導で反発。S&amp;P500は約0.8％高、ナスダックは約1.3％高。強い経済統計で長期金利は5％近くまで上昇したが、恐怖指数VIXは19前後に低下。次の焦点は12月9日のFRBの金利決定。
+
+単語：rebound＝反発 / chip maker＝半導体メーカー / manufacturing data＝製造業の統計 / Treasury yield＝米国債の利回り / fear index＝恐怖指数 / moving average＝移動平均線 / rate decision＝金利の決定
+
+参考：https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/ https://stockmarketwatch.com/digest/2026-12-01 https://investrade.com/market-review-december-01-2026/ https://247wallst.com/cards/money-went-back-into-tech-to-start-december-the-nasdaq-adde-gspc-market-bell-01m8spsa1jb0336mm5955st2tv</description>
+    <enclosure url="https://gould1006.github.io/market-radio/episodes/2026-12-02.mp3" length="3757340" type="audio/mpeg"/>
+    <guid isPermaLink="false">market-radio-2026-12-02</guid>
+    <pubDate>Wed, 02 Dec 2026 06:00:00 +0900</pubDate>
+    <itunes:duration>626</itunes:duration>
+  </item>
+</channel>
+</rss>
