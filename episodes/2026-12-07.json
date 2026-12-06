@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-07",
+ "date_en": "Monday, December 7th",
+ "date_ja": "12月7日、月曜日",
+ "title_ja": "AI株が急落、雇用は予想外のマイナス",
+ "summary_ja": "金曜の米国株はAI関連株の売りで大きく下落。ナスダックは約2.4％安、エヌビディアは約7.8％安。11月の雇用者数は予想に反して6千人減り、長期金利は5％ちょうど付近に低下した。今週の焦点は12月9日のFRBの金利決定。",
+ "segments": [
+  {"en": "Last Friday was a tough day for U.S. stocks.", "ja": "先週の金曜日は、アメリカの株にとって厳しい一日でした。"},
+  {"en": "Selling in AI stocks pulled the whole market down.", "ja": "AI関連株の売りが、市場全体を押し下げました。"},
+  {"en": "The Nasdaq fell about 2.4 percent and closed near 24,200.", "ja": "ナスダックは約2.4％下がり、2万4,200近くで取引を終えました。"},
+  {"en": "The S&P 500 lost about 1.5 percent and ended near 7,300.", "ja": "S&P500は約1.5％下がり、7,300近くで終わりました。"},
+  {"en": "The Dow dropped about 0.8 percent.", "ja": "ダウは約0.8％下がりました。"},
+  {"en": "This one day wiped out the gains from earlier in the week.", "ja": "この一日で、週の前半の上昇は帳消しになりました。"},
+  {"en": "Nvidia was the biggest story. Its shares fell almost 8 percent.", "ja": "一番の話題はエヌビディアで、株価は8％近く下がりました。"},
+  {"en": "A news report said the company would miss a deadline for a financial report.", "ja": "同社が決算書類の提出期限に間に合わないと報じられました。"},
+  {"en": "Another report said OpenAI's sales were below its own target.", "ja": "別の報道では、OpenAIの売上が自社の目標を下回ったとされました。"},
+  {"en": "These reports made investors worry about spending on AI.", "ja": "これらの報道で、投資家はAIへの投資の行方を心配しました。"},
+  {"en": "Chip stocks as a group fell more than 6 percent.", "ja": "半導体株は全体で6％以上下がりました。"},
+  {"en": "On the same day, the government released the November jobs report.", "ja": "同じ日に、政府は11月の雇用統計を発表しました。"},
+  {"en": "Experts expected about 90,000 new jobs.", "ja": "専門家は約9万人の雇用の増加を予想していました。"},
+  {"en": "Instead, the economy lost 6,000 jobs.", "ja": "ところが実際は、雇用が6千人減りました。"},
+  {"en": "However, the unemployment rate went down to 4.0 percent.", "ja": "ただ、失業率は4.0％に下がりました。"},
+  {"en": "Wages grew a little more slowly than expected.", "ja": "賃金の伸びは、予想より少しゆるやかでした。"},
+  {"en": "After the weak report, bond yields went down.", "ja": "弱い統計を受けて、債券の利回りは下がりました。"},
+  {"en": "The 10-year Treasury yield fell to about 5 percent.", "ja": "米10年国債の利回りは、約5％まで下がりました。"},
+  {"en": "The dollar stayed strong against the yen, at around 160 yen.", "ja": "ドルは円に対して強いままで、1ドル160円前後でした。"},
+  {"en": "This week, the big event is the Federal Reserve meeting.", "ja": "今週の大きな出来事は、FRBの会合です。"},
+  {"en": "The Fed will announce its decision on Wednesday, December 9.", "ja": "FRBは12月9日の水曜日に決定を発表します。"},
+  {"en": "Most traders expect a rate hike of 0.25 percentage points.", "ja": "多くのトレーダーは、0.25％ポイントの利上げを予想しています。"},
+  {"en": "The Bank of Japan will also meet later this month, on December 17 and 18.", "ja": "日銀も今月後半の12月17日と18日に会合を開きます。"},
+  {"en": "For Tokyo today, the first thing to watch is chip stocks.", "ja": "今日の東京で、まず注目したいのは半導体株です。"},
+  {"en": "After the sharp drop in New York, they may face selling pressure.", "ja": "ニューヨークでの急落を受けて、売りに押される可能性があります。"},
+  {"en": "Also watch the yen, because it is still weak near 160.", "ja": "円にも注目です。160円近くで弱いままだからです。"}
+ ],
+ "vocab": [
+  {"en": "sell-off", "ja": "売りが広がること、急落", "example_en": "An AI sell-off pulled stocks down.", "example_ja": "AI株の急落が株を押し下げた。"},
+  {"en": "wipe out", "ja": "帳消しにする", "example_en": "One bad day wiped out the week's gains.", "example_ja": "一日の下げで週の上昇が帳消しになった。"},
+  {"en": "deadline", "ja": "期限、締め切り", "example_en": "The company missed a deadline for its report.", "example_ja": "その会社は報告書の期限に間に合わなかった。"},
+  {"en": "jobs report", "ja": "雇用統計", "example_en": "The jobs report was weaker than expected.", "example_ja": "雇用統計は予想より弱かった。"},
+  {"en": "unemployment rate", "ja": "失業率", "example_en": "The unemployment rate fell to four percent.", "example_ja": "失業率は4％に下がった。"},
+  {"en": "wages", "ja": "賃金", "example_en": "Wages grew more slowly than expected.", "example_ja": "賃金の伸びは予想よりゆるやかだった。"},
+  {"en": "rate hike", "ja": "利上げ", "example_en": "Traders expect a rate hike this week.", "example_ja": "トレーダーは今週の利上げを予想している。"}
+ ],
+ "practice": [
+  {"q_en": "Why did U.S. stocks fall on Friday?", "hint_ja": "AI関連株の売り。", "answer_en": "Selling in AI stocks pulled the whole market down.", "answer_ja": "AI関連株の売りが市場全体を押し下げました。"},
+  {"q_en": "What did the November jobs report show?", "hint_ja": "雇用が6千人減った。", "answer_en": "The economy lost 6,000 jobs.", "answer_ja": "雇用が6千人減りました。"},
+  {"q_en": "What do most traders expect from the Fed this week?", "hint_ja": "0.25％ポイントの利上げ。", "answer_en": "They expect a rate hike of 0.25 percentage points.", "answer_ja": "0.25％ポイントの利上げを予想しています。"}
+ ],
+ "sources": [
+  "https://swingfolio.com/daily/us/2026-12-04/afternoon",
+  "https://www.stl.news/stock-market-closing-report-december-4-2026/",
+  "https://el-fondo.com/en/news/us-stocks-fall-as-nasdaq-slides-237-on-tech-sell-off",
+  "https://nglobenews.com/en/article/us-stocks-close-dec4-ai-selloff-wipes-week-gains-2026-12-04",
+  "https://stockanalysis.com/news/us-jobs-report-november-2026/",
+  "https://www.marketpulse.com/markets/us-payrolls-fall-by-6000-in-november-weakening-the-case-for-rapid-fed-hikes/",
+  "https://foxbusiness.com/economy/us-jobs-report-november-2026",
+  "https://theweekendspread.substack.com/p/the-close-friday-december-4-2026",
+  "https://www.kitco.com/news/off-the-wire/2026-12-04/dollar-drops-after-jobs-report-still-week",
+  "https://thelibraryestate.com/forex-day-close-report-dollars-sixth-weekly-gain-survives-a-payrolls-shock-as-yen-closes-past-160-dec-4-2026/",
+  "https://investinglive.com/central-banks/boj-tipped-to-hike-to-1-50-in-december-its-first-three-hike-year-in-37-years/"
+ ]
+}
