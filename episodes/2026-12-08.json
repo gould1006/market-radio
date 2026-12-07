@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-08",
+ "date_en": "Tuesday, December 8th",
+ "date_ja": "12月8日、火曜日",
+ "title_ja": "テスラ急落、エヌビディアも続落",
+ "summary_ja": "月曜の米国株はハイテク株中心に下落。テスラはスペースXとの合併交渉の打ち切りで10％超下がり、エヌビディアも5％超の続落。FRBは12月9日に0.25％ポイントの利上げが広く予想され、ドル円は160円台前半。",
+ "segments": [
+  {"en": "On Monday, U.S. tech stocks had another hard day.", "ja": "月曜日、アメリカのハイテク株はまた厳しい一日になりました。"},
+  {"en": "The Nasdaq fell more than 1 percent during the day.", "ja": "ナスダックは、日中に1％以上下がりました。"},
+  {"en": "The S&P 500 was down about 1 percent.", "ja": "S&P500は約1％下がりました。"},
+  {"en": "The Dow fell less than the other two.", "ja": "ダウの下げは、ほかの2つより小さくなりました。"},
+  {"en": "The biggest news was about Tesla and SpaceX.", "ja": "一番のニュースは、テスラとスペースXについてでした。"},
+  {"en": "The two companies had talked about joining together.", "ja": "2つの会社は、ひとつになることを話し合っていました。"},
+  {"en": "But they could not agree on the price, so the talks ended.", "ja": "しかし価格で合意できず、交渉は終わりました。"},
+  {"en": "Tesla shares dropped more than 10 percent.", "ja": "テスラの株価は10％以上下がりました。"},
+  {"en": "Nvidia also fell again, by more than 5 percent.", "ja": "エヌビディアも再び下がり、下げ幅は5％を超えました。"},
+  {"en": "It had already lost almost 8 percent last Friday.", "ja": "同社は先週の金曜日にも、8％近く下がっていました。"},
+  {"en": "The company said its quarterly report would be late.", "ja": "同社は、四半期の報告書の提出が遅れると発表しました。"},
+  {"en": "It also found problems in how it checks its own numbers.", "ja": "また、自社の数字を確かめる仕組みに問題が見つかったとしました。"},
+  {"en": "Its CEO is also expected to speak to Congress on Thursday.", "ja": "さらに、同社のCEOは木曜日に議会で話す予定です。"},
+  {"en": "Other chip stocks were weak too. Micron fell more than 7 percent.", "ja": "ほかの半導体株も弱く、マイクロンは7％以上下がりました。"},
+  {"en": "Not every big name went down. Meta rose more than 4 percent.", "ja": "すべての大型株が下がったわけではありません。メタは4％以上上がりました。"},
+  {"en": "In the bond market, things were quiet.", "ja": "債券市場は落ち着いていました。"},
+  {"en": "The 10-year Treasury yield stayed near 5 percent.", "ja": "米10年国債の利回りは、5％近くで変わりませんでした。"},
+  {"en": "The dollar weakened a little against the yen, to around 160 yen.", "ja": "ドルは円に対して少し弱くなり、1ドル160円前後になりました。"},
+  {"en": "Japan's finance minister warned again about sudden moves in the yen.", "ja": "日本の財務大臣は、円の急な動きについて再び警告しました。"},
+  {"en": "Tomorrow, the Federal Reserve will announce its rate decision.", "ja": "あす、FRBが金利の決定を発表します。"},
+  {"en": "Many investors expect a rise of 0.25 percentage points.", "ja": "多くの投資家は、0.25％ポイントの引き上げを予想しています。"},
+  {"en": "They will also listen for hints about next year.", "ja": "来年についてのヒントにも、耳を傾けることになります。"},
+  {"en": "On Thursday, new U.S. inflation data will come out.", "ja": "木曜日には、アメリカの新しい物価のデータが出ます。"},
+  {"en": "In Tokyo today, chip stocks may feel pressure after New York.", "ja": "今日の東京では、ニューヨークを受けて半導体株に売りが出るかもしれません。"},
+  {"en": "The Nikkei has been moving around the 60,000 level.", "ja": "日経平均は、6万円前後で動いています。"},
+  {"en": "Many traders may wait for the Fed before making big moves.", "ja": "多くのトレーダーは、大きく動く前にFRBの結果を待つかもしれません。"}
+ ],
+ "vocab": [
+  {"en": "merger", "ja": "合併", "example_en": "Tesla and SpaceX ended their merger talks.", "example_ja": "テスラとスペースXは合併交渉を打ち切った。"},
+  {"en": "agree on", "ja": "〜について合意する", "example_en": "They could not agree on the price.", "example_ja": "彼らは価格で合意できなかった。"},
+  {"en": "quarterly report", "ja": "四半期報告書", "example_en": "Nvidia said its quarterly report would be late.", "example_ja": "エヌビディアは四半期報告書が遅れると言った。"},
+  {"en": "chip stocks", "ja": "半導体株", "example_en": "Chip stocks were weak on Monday.", "example_ja": "月曜日、半導体株は弱かった。"},
+  {"en": "warn", "ja": "警告する", "example_en": "The minister warned about sudden moves in the yen.", "example_ja": "大臣は円の急な動きについて警告した。"},
+  {"en": "inflation data", "ja": "物価のデータ", "example_en": "New inflation data will come out on Thursday.", "example_ja": "木曜日に新しい物価のデータが出る。"},
+  {"en": "feel pressure", "ja": "圧力を受ける、売りに押される", "example_en": "Chip stocks may feel pressure today.", "example_ja": "今日、半導体株は売りに押されるかもしれない。"}
+ ],
+ "practice": [
+  {"q_en": "Why did Tesla shares drop on Monday?", "hint_ja": "スペースXとの交渉が終わった。", "answer_en": "Tesla and SpaceX could not agree on the price, so the talks ended.", "answer_ja": "テスラとスペースXは価格で合意できず、交渉が終わりました。"},
+  {"q_en": "What did Nvidia say about its quarterly report?", "hint_ja": "提出が遅れる。", "answer_en": "It said its quarterly report would be late.", "answer_ja": "四半期の報告書が遅れると言いました。"},
+  {"q_en": "What do many investors expect from the Fed tomorrow?", "hint_ja": "0.25％ポイントの引き上げ。", "answer_en": "They expect a rise of 0.25 percentage points.", "answer_ja": "0.25％ポイントの引き上げを予想しています。"}
+ ],
+ "sources": [
+  "https://live.euronext.com/en/financial-news/stocks-drop-tesla-nvidia-yields-and-dollar-ease-ahead-fed",
+  "https://www.marketscreener.com/news/wall-street-drops-as-ai-growth-worries-mount-tesla-tumbles-ce7851d3dc8df422",
+  "https://stockanalysis.com/news/nasdaq-100-falls-tesla-nvidia-ai-doubts/",
+  "https://stocktitan.net/articles/stock-market-today-live-december-7-2026",
+  "https://www.koreatimes.co.kr/world/20261208/market-turmoil-hits-tech-again-as-nasdaq-slides-13-and-tesla-tumbles-12",
+  "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/07/global-shares-mostly-decline-as-caution-sets-in-over-ai-related-shares/",
+  "https://www.el-fondo.com/en/news/sp-500-falls-083-amid-tech-drag-and-fed-rate-expectations",
+  "https://www.el-fondo.com/en/news/treasury-yields-hold-steady-ahead-of-fed-interest-rate-call",
+  "https://finscans.com/news/2026/12/07/usdjpy-slips-to-16035-as-yen-finds-support-amid",
+  "https://diamond.jp/zai/articles/-/1076513",
+  "https://thelibraryestate.com/japan-markets-pre-market-briefing-nikkei-reopens-below-60000-after-the-openai-report-broke-a-six-session-run-dec-7-2026/"
+ ]
+}
