@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-09",
+ "date_en": "Wednesday, December 9th",
+ "date_ja": "12月9日、水曜日",
+ "title_ja": "米国株は小反発、今夜FRBが利上げへ",
+ "summary_ja": "火曜の米国株は2日続いた下げのあと小さく反発し、マイクロソフトなどハイテク株が支えた。テスラは格下げでさらに下落、住宅株も弱かった。FRBは今夜0.25％ポイントの利上げが確実視され、ドル円は160円前後、米10年債利回りは5％前後。",
+ "segments": [
+  {"en": "On Tuesday, U.S. stocks bounced back a little after two bad days.", "ja": "火曜日、アメリカの株は2日間の下げのあと、少し持ち直しました。"},
+  {"en": "In the afternoon, the S&P 500 and the Dow were up about half a percent.", "ja": "午後の時点で、S&P500とダウは約0.5％上がっていました。"},
+  {"en": "The Nasdaq was doing a little better, with a gain of nearly 1 percent.", "ja": "ナスダックは少し良く、1％近く上がっていました。"},
+  {"en": "But many investors were careful before the Fed's big decision.", "ja": "しかし、多くの投資家はFRBの大きな決定を前に慎重でした。"},
+  {"en": "More stocks went down than went up.", "ja": "値上がりした銘柄より、値下がりした銘柄のほうが多くありました。"},
+  {"en": "Big tech companies helped the market the most.", "ja": "市場を一番支えたのは、大手のハイテク企業でした。"},
+  {"en": "Microsoft rose more than 2 percent, and Meta also went up.", "ja": "マイクロソフトは2％以上上がり、メタも上がりました。"},
+  {"en": "Chip stocks moved up and down during the day.", "ja": "半導体株は、一日の中で上がったり下がったりしました。"},
+  {"en": "Nvidia had fallen for four days in a row before Tuesday.", "ja": "エヌビディアは火曜日まで、4日続けて下がっていました。"},
+  {"en": "On Tuesday, it went from small gains to small losses and back again.", "ja": "火曜日は、小さな上げから小さな下げへ、そしてまた上げへと動きました。"},
+  {"en": "Tesla fell again, by around 2 to 3 percent.", "ja": "テスラはまた下がり、下げ幅は2〜3％ほどでした。"},
+  {"en": "A big bank lowered its rating on the stock.", "ja": "大手の銀行が、この株の評価を引き下げました。"},
+  {"en": "Housing stocks were weak too.", "ja": "住宅関連の株も弱くなりました。"},
+  {"en": "Home builder Toll Brothers fell about 4 percent after its earnings.", "ja": "住宅メーカーのトール・ブラザーズは、決算のあと約4％下がりました。"},
+  {"en": "Its profit for the last quarter was lower than before.", "ja": "前の四半期の利益が、以前より少なかったのです。"},
+  {"en": "The 10-year Treasury yield stayed around 5 percent.", "ja": "米10年国債の利回りは、5％前後のままでした。"},
+  {"en": "The dollar was near 160 yen.", "ja": "ドルは1ドル160円近くでした。"},
+  {"en": "Today, the Federal Reserve will finish its two-day meeting.", "ja": "今日、FRBは2日間の会合を終えます。"},
+  {"en": "It is widely expected to raise rates by 0.25 percentage points.", "ja": "0.25％ポイントの利上げが、広く予想されています。"},
+  {"en": "That would put its rate range at 4 to 4.25 percent.", "ja": "そうなると、金利の幅は4〜4.25％になります。"},
+  {"en": "Investors will listen closely to Chair Warsh at his press conference.", "ja": "投資家は、記者会見でのウォーシュ議長の話をよく聞くことになります。"},
+  {"en": "They want hints about rates next year.", "ja": "来年の金利についてのヒントを求めています。"},
+  {"en": "On Thursday, new U.S. inflation data will come out.", "ja": "木曜日には、アメリカの新しい物価のデータが出ます。"},
+  {"en": "In Japan, the Bank of Japan meets next week, and a rate rise is possible.", "ja": "日本では来週、日銀の会合があり、利上げの可能性があります。"},
+  {"en": "In Tokyo today, the market will trade before the Fed decision.", "ja": "今日の東京市場は、FRBの決定の前に取引されます。"},
+  {"en": "Yesterday, the Nikkei fell sharply in the morning but ended higher.", "ja": "きのう、日経平均は朝に大きく下がりましたが、上がって終わりました。"},
+  {"en": "Chip and AI stocks may again lead the moves today.", "ja": "今日も、半導体やAI関連の株が値動きを左右するかもしれません。"}
+ ],
+ "vocab": [
+  {"en": "bounce back", "ja": "持ち直す、反発する", "example_en": "U.S. stocks bounced back a little on Tuesday.", "example_ja": "火曜日、米国株は少し持ち直した。"},
+  {"en": "careful", "ja": "慎重な", "example_en": "Many investors were careful before the Fed's decision.", "example_ja": "多くの投資家はFRBの決定を前に慎重だった。"},
+  {"en": "in a row", "ja": "続けて、連続で", "example_en": "Nvidia had fallen for four days in a row.", "example_ja": "エヌビディアは4日連続で下がっていた。"},
+  {"en": "lower its rating", "ja": "評価を引き下げる、格下げする", "example_en": "A big bank lowered its rating on Tesla.", "example_ja": "大手銀行がテスラの評価を引き下げた。"},
+  {"en": "earnings", "ja": "決算、利益", "example_en": "Toll Brothers fell after its earnings.", "example_ja": "トール・ブラザーズは決算のあと下がった。"},
+  {"en": "raise rates", "ja": "利上げする", "example_en": "The Fed is expected to raise rates today.", "example_ja": "FRBは今日、利上げすると予想されている。"},
+  {"en": "press conference", "ja": "記者会見", "example_en": "Investors will listen to Chair Warsh at his press conference.", "example_ja": "投資家は記者会見でウォーシュ議長の話を聞く。"}
+ ],
+ "practice": [
+  {"q_en": "What did U.S. stocks do on Tuesday?", "hint_ja": "2日間の下げのあと、少し持ち直した。", "answer_en": "They bounced back a little after two bad days.", "answer_ja": "2日間の下げのあと、少し持ち直しました。"},
+  {"q_en": "Why did Tesla fall again?", "hint_ja": "大手の銀行が評価を引き下げた。", "answer_en": "A big bank lowered its rating on the stock.", "answer_ja": "大手の銀行が、この株の評価を引き下げたからです。"},
+  {"q_en": "What is the Fed expected to do today?", "hint_ja": "0.25％ポイントの利上げ。", "answer_en": "It is expected to raise rates by 0.25 percentage points.", "answer_ja": "0.25％ポイントの利上げが予想されています。"}
+ ],
+ "sources": [
+  "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html",
+  "https://gvwire.com/2026/12/08/wall-street-indexes-gain-as-tech-rebounds-investors-await-fed-decision/",
+  "https://www.marketscreener.com/news/s-p-500-nasdaq-edge-higher-as-hyperscalers-lead-recovery-ahead-of-fed-meeting-ce7850dada8ff221",
+  "https://hdfcsky.com/news/nasdaq-composite-rises-0-37percent-to-23913-82-as-chip-stocks-rebound-and-fed-meeting-begins",
+  "https://bytewire.news/dow-sp-500-rise-as-chip-stocks-wobble-bitcoin-steadies/",
+  "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-midday-dec-8-tesla-extends-10-rout-as-nasdaq-struggles-ahead-of-fed-decision/",
+  "https://www.schwab.com/learn/story/stock-market-update-open",
+  "https://finscans.com/news/2026/12/08/usdjpy-rises-to-16053-as-dollar-rebounds-ahead-of-fed",
+  "https://www.vtmarkets.com/en-asia/live-updates/yen-hovers-near-160-as-fed-decision-sets-tone-ahead-of-december-bank-of-japan-vote/",
+  "https://www.gaitame.com/media/entry/2026/12/09/035817",
+  "https://diamond.jp/zai/articles/-/1076513"
+ ]
+}
