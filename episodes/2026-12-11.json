@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-11",
+ "date_en": "Friday, December 11th",
+ "date_ja": "12月11日、金曜日",
+ "title_ja": "米国株が大幅安、ダウは一時1400ドル超の下げ",
+ "summary_ja": "11月の米消費者物価は前年比3.7％と予想どおりだったが、1月の追加利上げ観測やAI投資への不安から米国株は全面安となり、ダウは午後に1400ドルを超えて下げた。きのうの日経平均はFOMC通過の安心感で459円高。今日はメジャーSQの日。",
+ "segments": [
+  {"en": "Yesterday, U.S. stocks had a very bad day.", "ja": "きのう、アメリカの株はとても悪い一日になりました。"},
+  {"en": "In the afternoon, the Dow was down about 1,400 points.", "ja": "午後には、ダウは約1400ドル下がっていました。"},
+  {"en": "That was a drop of about 2.8 percent.", "ja": "これは約2.8％の下落でした。"},
+  {"en": "The S&P 500 and the Nasdaq were both down more than 2 percent.", "ja": "S&P500とナスダックも、どちらも2％以上下がっていました。"},
+  {"en": "The Dow fell below 50,000 again.", "ja": "ダウは、ふたたび5万ドルを下回りました。"},
+  {"en": "Almost every stock in the S&P 500 went down.", "ja": "S&P500のほとんどすべての銘柄が下がりました。"},
+  {"en": "In the morning, new data on U.S. prices came out.", "ja": "朝には、アメリカの物価の新しいデータが出ました。"},
+  {"en": "Prices in November were 3.7 percent higher than a year ago.", "ja": "11月の物価は、1年前より3.7％高くなっていました。"},
+  {"en": "This number was in line with what experts expected.", "ja": "この数字は、専門家の予想どおりでした。"},
+  {"en": "Gasoline got cheaper, but other prices kept rising.", "ja": "ガソリンは安くなりましたが、ほかの物価は上がり続けました。"},
+  {"en": "Many traders now think the Fed will raise rates again in January.", "ja": "多くのトレーダーは今、FRBが1月にまた金利を上げると考えています。"},
+  {"en": "Investors are also worried about the cost of building AI.", "ja": "投資家は、AIを作るための費用についても心配しています。"},
+  {"en": "A company called Nscale stopped work on a big data center.", "ja": "ネスケールという会社が、大きなデータセンターの工事を止めました。"},
+  {"en": "It said it needs more money to finish the project.", "ja": "計画をやり遂げるには、もっとお金が必要だと述べました。"},
+  {"en": "Caterpillar fell more than 6 percent on this news.", "ja": "このニュースで、キャタピラーは6％以上下がりました。"},
+  {"en": "Nvidia dropped about 4 to 5 percent.", "ja": "エヌビディアは約4〜5％下がりました。"},
+  {"en": "Its boss, Jensen Huang, answered questions from Congress behind closed doors.", "ja": "トップのジェンスン・フアン氏は、非公開で議会の質問に答えました。"},
+  {"en": "But Broadcom rose about 3 percent after strong earnings.", "ja": "しかし、ブロードコムは好調な決算を受けて約3％上がりました。"},
+  {"en": "Bitcoin fell below 48,000 dollars.", "ja": "ビットコインは4万8000ドルを下回りました。"},
+  {"en": "The 10-year Treasury yield stayed at about 4.92 percent.", "ja": "米10年国債の利回りは、約4.92％にとどまりました。"},
+  {"en": "The dollar got stronger against many other currencies.", "ja": "ドルは、ほかの多くの通貨に対して強くなりました。"},
+  {"en": "Against the yen, the dollar stayed around 161 yen.", "ja": "円に対しては、ドルは161円前後で推移しました。"},
+  {"en": "Yesterday in Tokyo, the Nikkei rose 459 points to about 59,814.", "ja": "きのうの東京では、日経平均が459円上がり、約5万9814円になりました。"},
+  {"en": "Investors felt relief after the Fed meeting was over.", "ja": "FRBの会合が終わり、投資家はほっとしました。"},
+  {"en": "Today, Tokyo may fall after the big drop on Wall Street.", "ja": "今日は、ウォール街の大きな下げを受けて、東京も下がるかもしれません。"},
+  {"en": "Chip stocks and AI-related stocks will be in focus.", "ja": "半導体株やAI関連株が注目されます。"},
+  {"en": "Today is also the special settlement day for futures and options, called SQ.", "ja": "今日は、先物とオプションの特別な清算日、SQでもあります。"}
+ ],
+ "vocab": [
+  {"en": "in line with", "ja": "〜と一致して、〜どおりで", "example_en": "The number was in line with what experts expected.", "example_ja": "その数字は専門家の予想どおりだった。"},
+  {"en": "fall below", "ja": "〜を下回る", "example_en": "The Dow fell below 50,000 again.", "example_ja": "ダウはふたたび5万ドルを下回った。"},
+  {"en": "be worried about", "ja": "〜を心配している", "example_en": "Investors are worried about the cost of building AI.", "example_ja": "投資家はAIを作る費用を心配している。"},
+  {"en": "finish", "ja": "やり遂げる、完成させる", "example_en": "The company needs more money to finish the project.", "example_ja": "その会社は計画をやり遂げるのにもっとお金が必要だ。"},
+  {"en": "behind closed doors", "ja": "非公開で", "example_en": "He answered questions behind closed doors.", "example_ja": "彼は非公開で質問に答えた。"},
+  {"en": "relief", "ja": "安心、ほっとすること", "example_en": "Investors felt relief after the meeting.", "example_ja": "会合のあと、投資家はほっとした。"},
+  {"en": "in focus", "ja": "注目されて", "example_en": "Chip stocks will be in focus today.", "example_ja": "今日は半導体株が注目される。"}
+ ],
+ "practice": [
+  {"q_en": "How much higher were U.S. prices in November than a year ago?", "hint_ja": "1年前より3.7％高い。", "answer_en": "They were 3.7 percent higher than a year ago.", "answer_ja": "1年前より3.7％高くなっていました。"},
+  {"q_en": "What are investors worried about?", "hint_ja": "AIを作るための費用。", "answer_en": "They are worried about the cost of building AI.", "answer_ja": "AIを作るための費用を心配しています。"},
+  {"q_en": "How did the Nikkei do yesterday?", "hint_ja": "459円上がった。", "answer_en": "The Nikkei rose 459 points to about 59,814.", "answer_ja": "日経平均は459円上がり、約5万9814円になりました。"}
+ ],
+ "sources": [
+  "https://www.bnnbloomberg.ca/markets/2026/12/10/the-sp-500-tumbles-2-and-the-dow-drops-1300-points-in-a-near-wipeout-on-wall-street/",
+  "https://thecompanychronicle.com/story/update-dow-down-1400-points-sp-500-near-correction-december-10-2026",
+  "https://www.archynewsy.com/dow-plunges-1414-points-as-stubborn-inflation-and-ai-financing-fears-trigger-wall-street-selloff/",
+  "https://financefeeds.com/why-is-the-stock-market-down-today-dow-1200-points-cpi/",
+  "https://piqmarkets.com/story/dow-falls-1-071-points-as-november-cpi-holds-at-3-7",
+  "https://qz.com/dow-drops-1324-points-ai-buildout-inflation-121026",
+  "https://tilt.now/news/story/2026-12-10-dow-drops-nearly-1-300-points-and-s-p-500-erases-1-3-baodiryn3ro6xcxte6aczkish",
+  "https://www.zaikei.co.jp/article/20261211/881698.html",
+  "https://www.oanda.jp/lab-education/market_news/kn_2026121102000008/",
+  "https://www.zaikei.co.jp/article/20261210/881622.html",
+  "https://www.kensinhan.com/entry/2026/12/10/213355"
+ ]
+}
