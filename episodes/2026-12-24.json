@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-24",
+ "date_en": "Thursday, December 24th",
+ "date_ja": "12月24日、木曜日",
+ "title_ja": "日経平均は816円安の続落、NYは半導体株が持ち直す",
+ "summary_ja": "水曜の日経平均は816円安の6万196円と続落し、アドバンテストなど半導体関連が大きく下げた。ニューヨークは取引の午後の時点で、前日に売られた半導体株が持ち直して主要3指数がそろって上昇。PCE物価指数は予想をやや上回り、1月の利上げ観測は続いている。今夜の米国市場は短縮取引で、明日はクリスマスで休場。",
+ "segments": [
+  {"en": "Let's start with Tokyo, where the Nikkei fell again on Wednesday.", "ja": "まずは東京から。水曜日、日経平均はまた下がりました。"},
+  {"en": "It lost about 817 points and closed at about 60,197.", "ja": "約817円下がり、約6万197円で終わりました。"},
+  {"en": "That is a drop of 1.3 percent, but it stayed above 60,000.", "ja": "1.3％の下落ですが、6万円は保ちました。"},
+  {"en": "The broader TOPIX index fell 0.6 percent.", "ja": "より幅広い銘柄を含むTOPIXは、0.6％下がりました。"},
+  {"en": "Chip stocks were sold after a big drop in U.S. chip stocks.", "ja": "アメリカの半導体株が大きく下がったのを受けて、半導体株が売られました。"},
+  {"en": "A rating company also downgraded Nvidia, and this worried investors.", "ja": "また、格付け会社がエヌビディアを格下げし、投資家を不安にさせました。"},
+  {"en": "Advantest fell about 6 percent and was the biggest drag on the Nikkei.", "ja": "アドバンテストは約6％下がり、日経平均を最も押し下げました。"},
+  {"en": "Tokyo Electron and Lasertec also went down.", "ja": "東京エレクトロンとレーザーテックも下がりました。"},
+  {"en": "Trading value was the lowest in about eight months.", "ja": "売買代金は、約8か月ぶりの少なさでした。"},
+  {"en": "Many investors seem to be resting before the holidays.", "ja": "多くの投資家が、休みの前にひと休みしているようです。"},
+  {"en": "Now, let's go to New York.", "ja": "では、ニューヨークに移りましょう。"},
+  {"en": "The market was still open when we made this show, so the final numbers may be different.", "ja": "この番組を作った時点で市場はまだ開いていたので、最終的な数字は違うかもしれません。"},
+  {"en": "In the afternoon, the Dow, the S&P 500 and the Nasdaq were all higher.", "ja": "午後の時点で、ダウ、S&P500、ナスダックはそろって上がっていました。"},
+  {"en": "Chip stocks recovered after their big drop on Tuesday.", "ja": "半導体株は、火曜日の大きな下げから持ち直しました。"},
+  {"en": "Nvidia fell 4.6 percent on Tuesday, but it rose on Wednesday.", "ja": "エヌビディアは火曜日に4.6％下がりましたが、水曜日は上がりました。"},
+  {"en": "The PCE report showed prices were 3.8 percent higher than a year ago.", "ja": "PCEの統計では、物価が1年前より3.8％高いことがわかりました。"},
+  {"en": "That was a little higher than expected.", "ja": "これは予想を少し上回りました。"},
+  {"en": "Core prices, without food and energy, rose 3.4 percent.", "ja": "食品とエネルギーを除いたコア物価は、3.4％上がりました。"},
+  {"en": "Many investors still expect the Fed to raise rates in January.", "ja": "多くの投資家は、FRBが1月に利上げすると今も見ています。"},
+  {"en": "The economy grew at a 4.3 percent pace in the third quarter.", "ja": "経済は、7月から9月に年率4.3％のペースで成長しました。"},
+  {"en": "The 10-year Treasury yield was about 5.03 percent.", "ja": "米10年国債の利回りは、約5.03％でした。"},
+  {"en": "Oil fell more than 3 percent, and Brent crude was about 88 dollars.", "ja": "原油は3％以上下がり、ブレント原油は約88ドルでした。"},
+  {"en": "President Trump said there was no immediate plan for new military action against Iran.", "ja": "トランプ大統領が、イランへの新たな軍事行動の差し迫った計画はないと述べました。"},
+  {"en": "Rare earth stocks like MP Materials rose about 6 percent.", "ja": "MPマテリアルズなどのレアアース株は、約6％上がりました。"},
+  {"en": "The dollar was just under 162 yen.", "ja": "ドルは162円近くでした。"},
+  {"en": "U.S. markets have a half day today and are closed tomorrow for Christmas.", "ja": "アメリカの市場は今日は半日の取引で、明日はクリスマスで休みです。"},
+  {"en": "In Tokyo today, watch whether chip stocks can recover like in New York.", "ja": "今日の東京では、半導体株がニューヨークのように持ち直せるかに注目です。"},
+  {"en": "Trading may stay quiet because many investors are on holiday.", "ja": "多くの投資家が休みなので、取引は静かなままかもしれません。"}
+ ],
+ "vocab": [
+  {"en": "downgrade", "ja": "格下げする", "example_en": "A rating company downgraded Nvidia.", "example_ja": "格付け会社がエヌビディアを格下げした。"},
+  {"en": "biggest drag", "ja": "最大の押し下げ要因", "example_en": "Advantest was the biggest drag on the Nikkei.", "example_ja": "アドバンテストが日経平均の最大の押し下げ要因だった。"},
+  {"en": "trading value", "ja": "売買代金", "example_en": "Trading value was the lowest in eight months.", "example_ja": "売買代金は8か月ぶりの少なさだった。"},
+  {"en": "recover", "ja": "持ち直す、回復する", "example_en": "Chip stocks recovered after their big drop.", "example_ja": "半導体株は大きな下げから持ち直した。"},
+  {"en": "than expected", "ja": "予想より", "example_en": "Prices rose a little more than expected.", "example_ja": "物価は予想より少し多く上がった。"},
+  {"en": "raise rates", "ja": "利上げする", "example_en": "Investors expect the Fed to raise rates in January.", "example_ja": "投資家はFRBが1月に利上げすると見ている。"},
+  {"en": "half day", "ja": "半日（の取引）", "example_en": "U.S. markets have a half day today.", "example_ja": "アメリカの市場は今日は半日の取引だ。"}
+ ],
+ "practice": [
+  {"q_en": "How did the Nikkei do on Wednesday?", "hint_ja": "約817円下がり、約6万197円で終わった。lost と closed を使って。", "answer_en": "It lost about 817 points and closed at about 60,197.", "answer_ja": "約817円下がり、約6万197円で終わりました。"},
+  {"q_en": "What did chip stocks in New York do on Wednesday?", "hint_ja": "火曜日の大きな下げから持ち直した。recovered を使って。", "answer_en": "They recovered after their big drop on Tuesday.", "answer_ja": "火曜日の大きな下げから持ち直しました。"},
+  {"q_en": "What do many investors expect the Fed to do?", "hint_ja": "1月に利上げする。raise rates を使って。", "answer_en": "They expect the Fed to raise rates in January.", "answer_ja": "FRBが1月に利上げすると見ています。"}
+ ],
+ "sources": [
+  "https://www.oanda.jp/lab-education/market_news/kn_2026122301001049/",
+  "https://finance.yahoo.co.jp/news/detail/a8b1e189b0f5a7321c97f6eae93732bc868c5858",
+  "https://www.koreatimes.co.kr/world/20261224/wall-street-drifts-in-its-last-full-day-of-trading-this-week",
+  "https://pro.thestreet.com/stock-market-today/2026-12-23",
+  "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
+  "https://journalarta.com/en/2026/12/24/stock-market-today-dow-and-sp-500-edge-higher-as-oil-prices-slide/",
+  "https://www.techflowpost.com/en-US/article/36338/us-stocks-dec-23-nasdaq-falls-1-08-nvidia-downgraded-sox-drops-4-57",
+  "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-23-105500626.html",
+  "https://www.el-fondo.com/en/news/wall-street-trades-mixed-as-core-pce-inflation-reaches-34"
+ ]
+}
