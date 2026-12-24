@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-25",
+ "date_en": "Friday, December 25th",
+ "date_ja": "12月25日、金曜日",
+ "title_ja": "日経平均は反発し6万615円、NYは米中休戦延長で続伸",
+ "summary_ja": "木曜の日経平均は418円高の6万615円と3日ぶりに反発し、半導体関連などが買われた。ニューヨークはクリスマスイブの短縮取引で、米中が貿易休戦を6か月延ばすことで合意したのを好感し、ダウが432ドル高と続伸。今日の米国市場はクリスマスで休場。",
+ "segments": [
+  {"en": "Merry Christmas! Let's start with Tokyo, where the Nikkei went up on Thursday.", "ja": "メリークリスマス！まずは東京から。木曜日、日経平均は上がりました。"},
+  {"en": "It gained about 419 points and closed at about 60,615.", "ja": "約419円上がり、約6万615円で終わりました。"},
+  {"en": "It was the first rise in three days.", "ja": "3日ぶりの上昇でした。"},
+  {"en": "The broader TOPIX index also went up.", "ja": "より幅広い銘柄を含むTOPIXも上がりました。"},
+  {"en": "Stocks rose after U.S. stocks bounced back on Wednesday.", "ja": "水曜日にアメリカの株が持ち直したのを受けて、株が上がりました。"},
+  {"en": "Chip and AI stocks like Tokyo Electron and Advantest were bought.", "ja": "東京エレクトロンやアドバンテストなど、半導体やAIの株が買われました。"},
+  {"en": "SoftBank Group and TDK also rose.", "ja": "ソフトバンクグループとTDKも上がりました。"},
+  {"en": "On the other hand, Toyota and Honda went down.", "ja": "一方で、トヨタとホンダは下がりました。"},
+  {"en": "Many foreign investors are on holiday, so trading was quiet.", "ja": "多くの海外の投資家が休みなので、取引は静かでした。"},
+  {"en": "Now, let's go to New York.", "ja": "では、ニューヨークに移りましょう。"},
+  {"en": "Thursday was Christmas Eve, so the market closed early, at 1 p.m.", "ja": "木曜日はクリスマスイブだったので、市場は午後1時に早く閉まりました。"},
+  {"en": "The Dow rose about 433 points, or 0.9 percent, to about 50,539.", "ja": "ダウは約433ドル、0.9％上がり、約5万539ドルになりました。"},
+  {"en": "The S&P 500 rose 0.7 percent, and the Nasdaq rose 0.6 percent.", "ja": "S&P500は0.7％、ナスダックは0.6％上がりました。"},
+  {"en": "The Dow and the S&P 500 had their second weekly gain in a row.", "ja": "ダウとS&P500は、2週続けて週間で上がりました。"},
+  {"en": "The main reason was good news about trade.", "ja": "主な理由は、貿易についての良いニュースでした。"},
+  {"en": "The U.S. and China agreed to extend their trade truce by six months.", "ja": "アメリカと中国が、貿易の休戦を6か月延ばすことで合意しました。"},
+  {"en": "This made investors feel better, and many kinds of stocks were bought.", "ja": "これで投資家の気持ちが明るくなり、いろいろな株が買われました。"},
+  {"en": "But there is still a worry about a new U.S. bill on AI chips.", "ja": "ただ、AI半導体に関するアメリカの新しい法案への心配は残っています。"},
+  {"en": "The bill would limit China's access to advanced AI chips.", "ja": "この法案は、中国が先端のAI半導体を手に入れるのを制限するものです。"},
+  {"en": "Investors are not sure if President Trump will sign it.", "ja": "投資家は、トランプ大統領が署名するかどうか確信が持てていません。"},
+  {"en": "Nvidia rose a little, and Meta and Alphabet also went up.", "ja": "エヌビディアは少し上がり、メタとアルファベットも上がりました。"},
+  {"en": "Many investors still expect the Fed to raise rates in January.", "ja": "多くの投資家は、FRBが1月に利上げすると今も見ています。"},
+  {"en": "The 10-year Treasury yield stayed at about 5.03 percent.", "ja": "米10年国債の利回りは、約5.03％のままでした。"},
+  {"en": "Oil went down again, to about 80 dollars a barrel.", "ja": "原油はまた下がり、1バレル約80ドルになりました。"},
+  {"en": "The dollar touched 162 yen, but then fell back to about 161.9 yen.", "ja": "ドルは一時162円をつけましたが、その後約161円90銭に戻りました。"},
+  {"en": "U.S. markets are closed today for Christmas.", "ja": "アメリカの市場は、今日はクリスマスで休みです。"},
+  {"en": "In Tokyo today, there is no new lead from New York, so trading may be very thin.", "ja": "今日の東京は、ニューヨークからの新しい手がかりがないので、取引はとても少ないかもしれません。"},
+  {"en": "Watch whether chip stocks can keep rising after the trade news.", "ja": "貿易のニュースのあと、半導体株が上がり続けられるかに注目です。"}
+ ],
+ "vocab": [
+  {"en": "trade truce", "ja": "貿易の休戦", "example_en": "The U.S. and China have a trade truce.", "example_ja": "アメリカと中国は貿易の休戦をしている。"},
+  {"en": "extend", "ja": "延ばす、延長する", "example_en": "They agreed to extend the truce by six months.", "example_ja": "彼らは休戦を6か月延ばすことで合意した。"},
+  {"en": "close early", "ja": "早く閉まる", "example_en": "The market closed early on Christmas Eve.", "example_ja": "市場はクリスマスイブに早く閉まった。"},
+  {"en": "weekly gain", "ja": "週間での上昇", "example_en": "The S&P 500 had its second weekly gain in a row.", "example_ja": "S&P500は2週続けて週間で上がった。"},
+  {"en": "in a row", "ja": "続けて、連続で", "example_en": "The Dow rose two days in a row.", "example_ja": "ダウは2日続けて上がった。"},
+  {"en": "bill", "ja": "法案", "example_en": "The bill would limit sales of AI chips.", "example_ja": "その法案はAI半導体の販売を制限するものだ。"},
+  {"en": "thin trading", "ja": "薄商い、取引が少ないこと", "example_en": "Thin trading is common during the holidays.", "example_ja": "休みの時期は薄商いがよくある。"}
+ ],
+ "practice": [
+  {"q_en": "How did the Nikkei do on Thursday?", "hint_ja": "約419円上がり、約6万615円で終わった。gained と closed を使って。", "answer_en": "It gained about 419 points and closed at about 60,615.", "answer_ja": "約419円上がり、約6万615円で終わりました。"},
+  {"q_en": "What did the U.S. and China agree to do?", "hint_ja": "貿易の休戦を6か月延ばす。extend を使って。", "answer_en": "They agreed to extend their trade truce by six months.", "answer_ja": "貿易の休戦を6か月延ばすことで合意しました。"},
+  {"q_en": "Why did the U.S. market close early on Thursday?", "hint_ja": "クリスマスイブだったから。Because it was で始めて。", "answer_en": "Because it was Christmas Eve, the market closed early.", "answer_ja": "クリスマスイブだったので、市場は早く閉まりました。"}
+ ],
+ "sources": [
+  "https://jp.investing.com/news/forex-news/article-1798574",
+  "https://zaikei.co.jp/article/20261224/884266.html",
+  "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/",
+  "https://www.oanda.jp/lab-education/market_news/kn_2026122501000059/",
+  "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html",
+  "https://themortgagereports.com/mortgage-rates-now/mortgage-rates-today-december-24-2026",
+  "https://www.oanda.jp/lab-education/market_news/kn_2026122502000005/",
+  "https://www.zaikei.co.jp/article/20261225/884297.html"
+ ]
+}
