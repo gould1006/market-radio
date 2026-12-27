@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-28",
+ "date_en": "Monday, December 28th",
+ "date_ja": "12月28日、月曜日",
+ "title_ja": "日経平均は反落し6万245円、今週は年末の短い週",
+ "summary_ja": "金曜の日経平均は370円安の6万245円と反落し、米国の半導体輸出規制への警戒からアドバンテストや東京エレクトロンが売られた。米国市場はクリスマスで休場。今週の東京は30日の大納会まで3日間で、年末に6万円を保てるか、28日の日銀「主な意見」と30日のFOMC議事要旨が焦点。",
+ "segments": [
+  {"en": "Good morning, and welcome to the last week of the year.", "ja": "おはようございます。今年最後の週へようこそ。"},
+  {"en": "On Friday, U.S. markets were closed for Christmas.", "ja": "金曜日、アメリカの市場はクリスマスで休みでした。"},
+  {"en": "So today, we start with Tokyo, where the Nikkei went down on Friday.", "ja": "なので今日は東京から始めます。金曜日、日経平均は下がりました。"},
+  {"en": "It lost about 370 points and closed at about 60,245.", "ja": "約370円下がり、約6万245円で終わりました。"},
+  {"en": "At one point, it was down more than 400 points.", "ja": "一時は400円以上下がっていました。"},
+  {"en": "But buyers came in near the 60,000 level.", "ja": "でも、6万円の近くでは買いが入りました。"},
+  {"en": "The broader TOPIX index also fell, by about 0.4 percent.", "ja": "より幅広い銘柄を含むTOPIXも、約0.4％下がりました。"},
+  {"en": "Chip stocks were sold, and Advantest and Tokyo Electron fell the most.", "ja": "半導体株が売られ、アドバンテストと東京エレクトロンが最も下がりました。"},
+  {"en": "Investors worried about new U.S. export controls on chips.", "ja": "投資家は、アメリカの半導体に関する新しい輸出規制を心配しました。"},
+  {"en": "There were reports that President Trump planned to sign the chip bill.", "ja": "トランプ大統領が半導体の法案に署名する予定だという報道がありました。"},
+  {"en": "SoftBank Group and TDK also went down.", "ja": "ソフトバンクグループとTDKも下がりました。"},
+  {"en": "On the other hand, Fast Retailing and Nintendo went up.", "ja": "一方で、ファーストリテイリングと任天堂は上がりました。"},
+  {"en": "Trading was thin because many foreign investors were still on holiday.", "ja": "多くの海外の投資家がまだ休みだったので、取引は少なめでした。"},
+  {"en": "Now, let's look back at New York's last trading day, Christmas Eve.", "ja": "では、ニューヨークの最後の取引日、クリスマスイブを振り返りましょう。"},
+  {"en": "The Dow ended at about 50,539, and the S&P 500 at about 7,431.", "ja": "ダウは約5万539ドル、S&P500は約7431で終わりました。"},
+  {"en": "The 10-year Treasury yield is still about 5.03 percent.", "ja": "米10年国債の利回りは、今も約5.03％です。"},
+  {"en": "The dollar is near 162 yen, a level where people watch for intervention.", "ja": "ドルは162円近くで、介入が警戒される水準です。"},
+  {"en": "This week is short in both Tokyo and New York.", "ja": "今週は東京もニューヨークも短い週です。"},
+  {"en": "Tokyo has only three trading days, and the last one is Wednesday.", "ja": "東京の取引日は3日だけで、最後は水曜日です。"},
+  {"en": "U.S. markets are open until Thursday and closed on New Year's Day.", "ja": "アメリカの市場は木曜日まで開いていて、元日は休みです。"},
+  {"en": "Today, the Bank of Japan will release a summary of opinions from its December meeting.", "ja": "今日、日本銀行が12月の会合の「主な意見」を公表します。"},
+  {"en": "On Wednesday, the Fed will release the minutes of its December meeting.", "ja": "水曜日には、FRBが12月の会合の議事要旨を公表します。"},
+  {"en": "The Fed raised rates in December, and many expect another hike in January.", "ja": "FRBは12月に利上げし、多くの人が1月にもう一度の利上げを予想しています。"},
+  {"en": "In Tokyo this week, a big question is whether the Nikkei can stay above 60,000.", "ja": "今週の東京では、日経平均が6万円を上回ったままでいられるかが大きな焦点です。"},
+  {"en": "If it does, the Nikkei will be up about 20 percent this year.", "ja": "もしそうなれば、日経平均は今年約20％上がったことになります。"},
+  {"en": "Today, also watch whether chip stocks can recover after Friday's drop.", "ja": "今日は、金曜日の下げのあと半導体株が戻せるかにも注目です。"}
+ ],
+ "vocab": [
+  {"en": "export controls", "ja": "輸出規制", "example_en": "The new export controls would limit chip sales to China.", "example_ja": "新しい輸出規制は中国への半導体の販売を制限するものだ。"},
+  {"en": "at one point", "ja": "一時、ある時点で", "example_en": "At one point, the Nikkei was down 400 points.", "example_ja": "一時、日経平均は400円下がっていた。"},
+  {"en": "intervention", "ja": "（為替）介入", "example_en": "People watch for intervention when the dollar nears 162 yen.", "example_ja": "ドルが162円に近づくと、人々は介入を警戒する。"},
+  {"en": "trading day", "ja": "取引日、営業日", "example_en": "Tokyo has only three trading days this week.", "example_ja": "東京は今週、取引日が3日しかない。"},
+  {"en": "minutes", "ja": "議事要旨、議事録", "example_en": "The Fed will release the minutes on Wednesday.", "example_ja": "FRBは水曜日に議事要旨を公表する。"},
+  {"en": "stay above", "ja": "〜を上回ったままでいる", "example_en": "Can the Nikkei stay above 60,000?", "example_ja": "日経平均は6万円を上回ったままでいられるだろうか？"},
+  {"en": "recover", "ja": "回復する、戻す", "example_en": "Chip stocks may recover after the drop.", "example_ja": "半導体株は下げのあと回復するかもしれない。"}
+ ],
+ "practice": [
+  {"q_en": "How did the Nikkei do on Friday?", "hint_ja": "約370円下がり、約6万245円で終わった。lost と closed を使って。", "answer_en": "It lost about 370 points and closed at about 60,245.", "answer_ja": "約370円下がり、約6万245円で終わりました。"},
+  {"q_en": "Why were chip stocks sold?", "hint_ja": "投資家がアメリカの新しい輸出規制を心配したから。Because investors worried で始めて。", "answer_en": "Because investors worried about new U.S. export controls on chips.", "answer_ja": "投資家がアメリカの半導体に関する新しい輸出規制を心配したからです。"},
+  {"q_en": "How many trading days does Tokyo have this week?", "hint_ja": "3日だけ。最後は水曜日。only を使って。", "answer_en": "Tokyo has only three trading days, and the last one is Wednesday.", "answer_ja": "東京の取引日は3日だけで、最後は水曜日です。"}
+ ],
+ "sources": [
+  "https://s.kabutan.jp/news/n202612251000/",
+  "https://s.kabutan.jp/news/n202612250965/",
+  "https://zaikei.co.jp/article/20261225/884475.html",
+  "https://s.kabutan.jp/news/n202612251245/",
+  "https://s.kabutan.jp/news/n202612251177/",
+  "https://kalkine.com/news/general-news/what-does-the-week-ahead-hold-after-christmas-with-usd-183-billion-of-treasury-auctions-and-fed-minutes",
+  "https://tradingeconomics.com/articles/12242026175241.htm",
+  "https://www.brecorder.com/news/40454550",
+  "https://zai.diamond.jp/articles/-/501408",
+  "https://zai.diamond.jp/articles/-/501403",
+  "https://www.zaikei.co.jp/article/20261225/884337.html"
+ ]
+}
