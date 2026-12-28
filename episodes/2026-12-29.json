@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-29",
+ "date_en": "Tuesday, December 29th",
+ "date_ja": "12月29日、火曜日",
+ "title_ja": "日経平均は続落し6万円割れ、NYは米軍のキューバ攻撃で軟調",
+ "summary_ja": "月曜の日経平均は297円安の5万9947円と続落し、終値で6万円を割った。米国の半導体輸出規制への警戒で半導体株が売られた一方、TOPIXは小幅に上昇した。休み明けのニューヨークは、米軍のキューバ攻撃と半導体の輸出規制法を受けて、ハイテク株を中心に下げて取引された。",
+ "segments": [
+  {"en": "Good morning. Let's start with Tokyo, where the Nikkei fell again on Monday.", "ja": "おはようございます。まずは東京から。月曜日、日経平均はまた下がりました。"},
+  {"en": "It lost about 298 points and closed at about 59,947.", "ja": "約298円下がり、約5万9947円で終わりました。"},
+  {"en": "It was the first close below 60,000 since December 17th.", "ja": "終値で6万円を下回ったのは、12月17日以来でした。"},
+  {"en": "Chip stocks were sold again, because of worries about U.S. export controls.", "ja": "アメリカの輸出規制への心配から、半導体株がまた売られました。"},
+  {"en": "President Trump said he would not sign the chip bill.", "ja": "トランプ大統領は、半導体の法案に署名しないと言いました。"},
+  {"en": "But he will let it become law without his signature.", "ja": "でも、署名なしで法律になることは認めるとしています。"},
+  {"en": "SoftBank Group, Advantest and Fast Retailing were weak.", "ja": "ソフトバンクグループ、アドバンテスト、ファーストリテイリングは弱い動きでした。"},
+  {"en": "But the broader TOPIX index went up a little.", "ja": "でも、より幅広い銘柄を含むTOPIXは少し上がりました。"},
+  {"en": "In fact, more stocks went up than went down.", "ja": "実際、上がった銘柄のほうが下がった銘柄より多かったです。"},
+  {"en": "Bank stocks and shipping stocks were bought.", "ja": "銀行株と海運株が買われました。"},
+  {"en": "Nichirei jumped after news of a possible tender offer.", "ja": "ニチレイは、TOB（株式公開買い付け）の可能性が報じられて急に上がりました。"},
+  {"en": "The dollar was at about 162.4 yen in the afternoon.", "ja": "午後、ドルは約162.4円でした。"},
+  {"en": "Also on Monday, the Bank of Japan released a summary of opinions from its December meeting.", "ja": "また月曜日、日本銀行は12月の会合の「主な意見」を公表しました。"},
+  {"en": "Some members said the bank should adjust its support for the economy step by step.", "ja": "一部の委員は、日銀は経済への支えを少しずつ調整すべきだと述べました。"},
+  {"en": "Now, to New York, where markets opened again after Christmas.", "ja": "次はニューヨークです。クリスマスのあと、市場が再び開きました。"},
+  {"en": "On Monday, the United States carried out a military strike on a site in Havana, Cuba.", "ja": "月曜日、アメリカはキューバのハバナにある施設に軍事攻撃を行いました。"},
+  {"en": "The White House said the target was Cuba's drone and missile program.", "ja": "ホワイトハウスは、標的はキューバのドローンとミサイルの計画だと述べました。"},
+  {"en": "Cuba denies having such a program.", "ja": "キューバは、そのような計画があることを否定しています。"},
+  {"en": "U.S. stocks were lower in Monday trading, and tech stocks fell the most.", "ja": "月曜の取引で米国株は下がり、ハイテク株が最も下がりました。"},
+  {"en": "The Nasdaq was down more than the Dow, and Nvidia lost about 2 percent.", "ja": "ナスダックはダウより大きく下がり、エヌビディアは約2％下がりました。"},
+  {"en": "Oil was near 80 dollars a barrel.", "ja": "原油は1バレル80ドル近くでした。"},
+  {"en": "The 10-year Treasury yield held at about 5.03 percent.", "ja": "米10年国債の利回りは、約5.03％で変わりませんでした。"},
+  {"en": "On Wednesday, the Fed will release the minutes of its December meeting.", "ja": "水曜日には、FRBが12月の会合の議事要旨を公表します。"},
+  {"en": "Tokyo has two trading days left this year, today and Wednesday.", "ja": "東京は今年、取引日があと2日、今日と水曜日です。"},
+  {"en": "Today, watch whether chip stocks can hold up after New York's drop.", "ja": "今日は、ニューヨークの下げのあと、半導体株が持ちこたえられるかに注目です。"},
+  {"en": "The big question is whether the Nikkei can end the year above 60,000.", "ja": "大きな焦点は、日経平均が6万円を上回って年を終えられるかです。"}
+ ],
+ "vocab": [
+  {"en": "fall below", "ja": "〜を下回る", "example_en": "The Nikkei fell below 60,000 on Monday.", "example_ja": "月曜日、日経平均は6万円を下回った。"},
+  {"en": "become law", "ja": "法律になる、成立する", "example_en": "The chip bill will become law without his signature.", "example_ja": "半導体の法案は、彼の署名なしで成立する。"},
+  {"en": "tender offer", "ja": "株式公開買い付け（TOB）", "example_en": "The stock jumped after news of a tender offer.", "example_ja": "TOBの報道でその株は急に上がった。"},
+  {"en": "military strike", "ja": "軍事攻撃", "example_en": "The military strike made investors nervous.", "example_ja": "その軍事攻撃で投資家は不安になった。"},
+  {"en": "deny", "ja": "否定する", "example_en": "Cuba denies having a missile program.", "example_ja": "キューバはミサイル計画があることを否定している。"},
+  {"en": "summary of opinions", "ja": "主な意見（日銀）", "example_en": "The Bank of Japan released a summary of opinions.", "example_ja": "日本銀行は「主な意見」を公表した。"},
+  {"en": "hold up", "ja": "持ちこたえる", "example_en": "Can chip stocks hold up today?", "example_ja": "半導体株は今日持ちこたえられるだろうか？"}
+ ],
+ "practice": [
+  {"q_en": "How did the Nikkei do on Monday?", "hint_ja": "約298円下がり、約5万9947円で終わった。lost と closed を使って。", "answer_en": "It lost about 298 points and closed at about 59,947.", "answer_ja": "約298円下がり、約5万9947円で終わりました。"},
+  {"q_en": "What did the TOPIX index do?", "hint_ja": "より幅広いTOPIXは少し上がった。went up a little を使って。", "answer_en": "The broader TOPIX index went up a little.", "answer_ja": "より幅広い銘柄を含むTOPIXは少し上がりました。"},
+  {"q_en": "What is the big question for the Nikkei this year?", "hint_ja": "6万円を上回って年を終えられるか。whether を使って。", "answer_en": "The big question is whether the Nikkei can end the year above 60,000.", "answer_ja": "大きな焦点は、日経平均が6万円を上回って年を終えられるかです。"}
+ ],
+ "sources": [
+  "https://zai.diamond.jp/articles/-/501468",
+  "https://www.zaikei.co.jp/article/20261228/884709.html",
+  "https://www.media-ir.com/news/?p=193025",
+  "https://finance.yahoo.co.jp/news/detail/b74e7291d3b3f46394b9c7258c4d224d55e48f5d",
+  "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
+  "https://finance.yahoo.com/markets/stocks/articles/nasdaq-p-500-falls-cuba-165709158.html",
+  "https://pro.thestreet.com/stock-market-today/2026-12-28",
+  "https://aroundprague.cz/en/news/us/stock-market-today-dow-slips-157-points-nasdaq-falls-0-80-as-cuba-strike-and",
+  "https://eurasiabusinessnews.com/2026/12/28/stock-market-today-december-28-2026-stocks-fall-and-the-dollar-strengthens-after-u-s-strikes-cuba/",
+  "https://squawknews.com/brief/livecast/2026-12-28"
+ ]
+}
