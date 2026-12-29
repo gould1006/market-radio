@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-30",
+ "date_en": "Wednesday, December 30th",
+ "date_ja": "12月30日、水曜日",
+ "title_ja": "日経平均は808円高で6万円回復、今日は大納会",
+ "summary_ja": "火曜の日経平均は808円高の6万755円と3日ぶりに大きく反発し、高値で引けた。アドバンテストや東京エレクトロンなど半導体株が買い戻された。ニューヨークは米10年債利回りが5％台に上がるなか、ハイテク株を中心に下げて取引された。",
+ "segments": [
+  {"en": "Good morning. Let's start with Tokyo, where the Nikkei jumped on Tuesday.", "ja": "おはようございます。まずは東京から。火曜日、日経平均は大きく上がりました。"},
+  {"en": "It gained about 809 points and closed at about 60,756.", "ja": "約809円上がり、約6万756円で終わりました。"},
+  {"en": "It was the first rise in three days, and it closed back above 60,000.", "ja": "3日ぶりの上昇で、終値で6万円台に戻りました。"},
+  {"en": "The Nikkei also closed at its highest level of the day.", "ja": "日経平均は、その日の一番高い水準で取引を終えました。"},
+  {"en": "Chip stocks were bought back after two weak days.", "ja": "2日間弱かった半導体株が買い戻されました。"},
+  {"en": "Advantest and Tokyo Electron pushed the index up the most.", "ja": "アドバンテストと東京エレクトロンが、指数を最も押し上げました。"},
+  {"en": "Many investors felt the U.S. strike on Cuba would not hurt the economy much.", "ja": "多くの投資家は、アメリカのキューバ攻撃は経済にあまり影響しないと感じました。"},
+  {"en": "The broader TOPIX index also went up.", "ja": "より幅広い銘柄を含むTOPIXも上がりました。"},
+  {"en": "Machinery and shipping stocks were strong.", "ja": "機械株と海運株が強い動きでした。"},
+  {"en": "But drug makers and food companies were weak.", "ja": "でも、製薬会社と食品会社は弱い動きでした。"},
+  {"en": "The dollar stayed in the high 162 yen range.", "ja": "ドルは162円台後半で推移しました。"},
+  {"en": "Now, to New York, where stocks were lower in Tuesday trading.", "ja": "次はニューヨークです。火曜の取引で株は下がりました。"},
+  {"en": "Tech stocks fell the most, so the Nasdaq was down more than the Dow.", "ja": "ハイテク株が最も下がったので、ナスダックはダウより大きく下がりました。"},
+  {"en": "Investors are still worried about whether the AI boom can continue.", "ja": "投資家は、AIブームが続くかどうかをまだ心配しています。"},
+  {"en": "Micron and Nvidia were among the chip stocks that fell.", "ja": "マイクロンやエヌビディアなどの半導体株が下がりました。"},
+  {"en": "Alphabet also dropped after it reported a cyber attack.", "ja": "アルファベットも、サイバー攻撃を受けたと公表して下がりました。"},
+  {"en": "After the U.S. strike, Cuba cut its diplomatic ties with the United States.", "ja": "アメリカの攻撃のあと、キューバはアメリカとの外交関係を断ちました。"},
+  {"en": "Some travel stocks, like cruise lines and airlines, were weak.", "ja": "クルーズ会社や航空会社など、一部の旅行関連株が弱い動きでした。"},
+  {"en": "On the other hand, Moderna rose about 7 percent.", "ja": "一方で、モデルナは約7％上がりました。"},
+  {"en": "The 10-year Treasury yield rose to about 5.06 percent.", "ja": "米10年国債の利回りは、約5.06％に上がりました。"},
+  {"en": "At one point, it reached 5.10 percent, the highest in nearly four weeks.", "ja": "一時は5.10％と、約4週間ぶりの高さになりました。"},
+  {"en": "Higher yields can weigh on tech stocks.", "ja": "利回りが上がると、ハイテク株の重しになることがあります。"},
+  {"en": "Oil was near 80 dollars a barrel.", "ja": "原油は1バレル80ドル近くでした。"},
+  {"en": "Later today, the Fed will release the minutes of its December meeting.", "ja": "今日このあと、FRBが12月の会合の議事要旨を公表します。"},
+  {"en": "Today is the last trading day of the year in Tokyo.", "ja": "今日は東京で、今年最後の取引日です。"},
+  {"en": "Watch whether chip stocks can hold their gains after New York's drop.", "ja": "ニューヨークの下げのあと、半導体株が上昇分を保てるかに注目です。"},
+  {"en": "The big question is whether the Nikkei can finish the year above 60,000.", "ja": "大きな焦点は、日経平均が6万円を上回って今年を終えられるかです。"}
+ ],
+ "vocab": [
+  {"en": "buy back", "ja": "買い戻す", "example_en": "Chip stocks were bought back on Tuesday.", "example_ja": "火曜日、半導体株が買い戻された。"},
+  {"en": "push up", "ja": "押し上げる", "example_en": "Advantest pushed the index up the most.", "example_ja": "アドバンテストが指数を最も押し上げた。"},
+  {"en": "the highest level of the day", "ja": "その日の最高値（高値引け）", "example_en": "The Nikkei closed at the highest level of the day.", "example_ja": "日経平均はその日の最高値で引けた。"},
+  {"en": "diplomatic ties", "ja": "外交関係", "example_en": "Cuba cut its diplomatic ties with the United States.", "example_ja": "キューバはアメリカとの外交関係を断った。"},
+  {"en": "cyber attack", "ja": "サイバー攻撃", "example_en": "The company reported a cyber attack.", "example_ja": "その会社はサイバー攻撃を受けたと公表した。"},
+  {"en": "weigh on", "ja": "〜の重しになる", "example_en": "Higher yields can weigh on tech stocks.", "example_ja": "利回りの上昇はハイテク株の重しになりうる。"},
+  {"en": "last trading day", "ja": "最後の取引日（大納会）", "example_en": "Today is the last trading day of the year.", "example_ja": "今日は今年最後の取引日だ。"}
+ ],
+ "practice": [
+  {"q_en": "How did the Nikkei do on Tuesday?", "hint_ja": "約809円上がり、約6万756円で終わった。gained と closed を使って。", "answer_en": "It gained about 809 points and closed at about 60,756.", "answer_ja": "約809円上がり、約6万756円で終わりました。"},
+  {"q_en": "Which stocks pushed the Nikkei up the most?", "hint_ja": "アドバンテストと東京エレクトロン。pushed ... up を使って。", "answer_en": "Advantest and Tokyo Electron pushed the index up the most.", "answer_ja": "アドバンテストと東京エレクトロンが、指数を最も押し上げました。"},
+  {"q_en": "What happened to the 10-year Treasury yield?", "hint_ja": "約5.06％に上がった。rose to を使って。", "answer_en": "The 10-year Treasury yield rose to about 5.06 percent.", "answer_ja": "米10年国債の利回りは、約5.06％に上がりました。"}
+ ],
+ "sources": [
+  "https://www.zaikei.co.jp/article/20261229/884927.html",
+  "https://www.oanda.jp/lab-education/market_news/mn_1051072_202612291759/",
+  "https://finance.yahoo.co.jp/news/detail/1bbb67f5b89c54c1bf5714ef421cc84e8297f116",
+  "https://fx.minkabu.jp/news/388348",
+  "https://pro.thestreet.com/stock-market-today/2026-12-29",
+  "https://bnnbloomberg.ca/investing/2026/12/29/wall-street-opens-mostly-lower-as-declines-in-travel-and-tech-stocks-weigh-on-market",
+  "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+  "https://www.kitco.com/news/off-the-wire/2026-12-29/us-stock-futures-slip-ai-trade-and-cuba-jitters-persist-yields-jump",
+  "https://finance.yahoo.com/markets/stocks/articles/wall-st-set-muted-open-133414180.html"
+ ]
+}
