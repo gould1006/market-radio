@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-31",
+ "date_en": "Thursday, December 31st",
+ "date_ja": "12月31日、木曜日",
+ "title_ja": "日経平均は年間上げ幅が過去最大、NYは3日続落",
+ "summary_ja": "大納会の日経平均は304円高の6万1060円で、初めて6万円台で年を越した。年間の上げ幅は約1万720円で過去最大。ニューヨークはハイテク株の売りで3日続落し、FRBの議事要旨ではほとんどの参加者がさらなる利上げを支持していた。",
+ "segments": [
+  {"en": "Good morning. Today is the last day of the year.", "ja": "おはようございます。今日は今年最後の日です。"},
+  {"en": "Let's start with Tokyo, where the year's trading ended on Wednesday.", "ja": "まずは東京から。水曜日に今年の取引が終わりました。"},
+  {"en": "The Nikkei rose about 305 points and closed at about 61,060.", "ja": "日経平均は約305円上がり、約6万1060円で終わりました。"},
+  {"en": "It was the first time the Nikkei ended a year above 60,000.", "ja": "日経平均が6万円を上回って年を終えたのは、初めてです。"},
+  {"en": "It was also a record year-end close for the third year in a row.", "ja": "年末の終値としても、3年連続で過去最高になりました。"},
+  {"en": "Over the whole year, the Nikkei gained about 10,720 points.", "ja": "1年間で、日経平均は約1万720円上がりました。"},
+  {"en": "That is about 21 percent, and the biggest yearly gain in points ever.", "ja": "約21％の上昇で、年間の上げ幅としては過去最大です。"},
+  {"en": "The year's high came in June, at about 72,366.", "ja": "今年の最高値は6月で、約7万2366円でした。"},
+  {"en": "So the Nikkei ended the year well below that peak.", "ja": "ですから日経平均は、その高値をかなり下回って年を終えました。"},
+  {"en": "On Wednesday, shipping stocks rose the most.", "ja": "水曜日は、海運株が最も大きく上がりました。"},
+  {"en": "Software and game companies were also bought.", "ja": "ソフトウェアやゲームの会社も買われました。"},
+  {"en": "But Tokyo Electron fell and pulled the index down the most.", "ja": "でも東京エレクトロンは下がり、指数を最も押し下げました。"},
+  {"en": "Now, to New York, where stocks fell for the third straight day.", "ja": "次はニューヨークです。株は3日続けて下がりました。"},
+  {"en": "In afternoon trading, the S&P 500 and the Dow were down about 1 percent.", "ja": "午後の取引で、S&P500とダウは約1％下がっていました。"},
+  {"en": "Tech stocks led the drop again.", "ja": "今回もハイテク株が下げを主導しました。"},
+  {"en": "Nvidia and Meta were among the big tech names that fell.", "ja": "エヌビディアやメタなどの大手ハイテク株が下がりました。"},
+  {"en": "Some investors worry that AI profits will not be as big as hoped.", "ja": "AIの利益が期待ほど大きくならないと心配する投資家もいます。"},
+  {"en": "On the other hand, cybersecurity stocks like CrowdStrike went up.", "ja": "一方で、クラウドストライクなどのサイバーセキュリティ株は上がりました。"},
+  {"en": "The Fed released the minutes of its December meeting.", "ja": "FRBは、12月の会合の議事要旨を公表しました。"},
+  {"en": "At that meeting, the Fed raised rates by a quarter point.", "ja": "その会合で、FRBは0.25％の利上げをしました。"},
+  {"en": "The minutes showed that almost all members expect more rate hikes.", "ja": "議事要旨では、ほとんどのメンバーがさらなる利上げを見込んでいました。"},
+  {"en": "A couple of members even talked about a bigger, half-point hike.", "ja": "さらに大きい0.5％の利上げを話題にしたメンバーも数人いました。"},
+  {"en": "The 10-year Treasury yield stayed at about 5.06 percent.", "ja": "米10年国債の利回りは、約5.06％で推移しました。"},
+  {"en": "The dollar was around 162 yen, a little weaker than the day before.", "ja": "ドルは162円前後で、前の日より少し弱くなりました。"},
+  {"en": "Oil prices fell, and Brent crude was near 85 dollars.", "ja": "原油価格は下がり、北海ブレント原油は85ドル近くでした。"},
+  {"en": "U.S. markets will be closed tomorrow for New Year's Day.", "ja": "アメリカ市場は、明日は元日で休みです。"},
+  {"en": "The Tokyo market is closed now and will open again on Monday, January 4th.", "ja": "東京市場は今お休みで、1月4日の月曜日に再開します。"},
+  {"en": "On that first day, watch whether chip stocks can recover after New York's drop.", "ja": "その初日は、ニューヨークの下げのあとに半導体株が持ち直せるかに注目です。"}
+ ],
+ "vocab": [
+  {"en": "year-end close", "ja": "年末の終値", "example_en": "It was a record year-end close for the Nikkei.", "example_ja": "日経平均にとって過去最高の年末終値だった。"},
+  {"en": "in a row", "ja": "連続で", "example_en": "It was a record for the third year in a row.", "example_ja": "3年連続の最高記録だった。"},
+  {"en": "yearly gain", "ja": "年間の上昇（幅）", "example_en": "This was the biggest yearly gain ever.", "example_ja": "これは過去最大の年間上昇幅だった。"},
+  {"en": "peak", "ja": "高値、ピーク", "example_en": "The Nikkei ended the year well below its peak.", "example_ja": "日経平均は高値をかなり下回って年を終えた。"},
+  {"en": "pull down", "ja": "押し下げる", "example_en": "Tokyo Electron pulled the index down the most.", "example_ja": "東京エレクトロンが指数を最も押し下げた。"},
+  {"en": "minutes", "ja": "議事要旨、議事録", "example_en": "The Fed released the minutes of its meeting.", "example_ja": "FRBは会合の議事要旨を公表した。"},
+  {"en": "rate hike", "ja": "利上げ", "example_en": "Almost all members expect more rate hikes.", "example_ja": "ほとんどのメンバーがさらなる利上げを見込んでいる。"}
+ ],
+ "practice": [
+  {"q_en": "How much did the Nikkei gain over the whole year?", "hint_ja": "約1万720円上がった。gained を使って。", "answer_en": "Over the whole year, the Nikkei gained about 10,720 points.", "answer_ja": "1年間で、日経平均は約1万720円上がりました。"},
+  {"q_en": "What did the Fed minutes show?", "hint_ja": "ほとんどのメンバーがさらなる利上げを見込んでいた。almost all と rate hikes を使って。", "answer_en": "The minutes showed that almost all members expect more rate hikes.", "answer_ja": "議事要旨では、ほとんどのメンバーがさらなる利上げを見込んでいました。"},
+  {"q_en": "When will the Tokyo market open again?", "hint_ja": "1月4日の月曜日。open again on を使って。", "answer_en": "It will open again on Monday, January 4th.", "answer_ja": "1月4日の月曜日に再開します。"}
+ ],
+ "sources": [
+  "https://www.nikkinonline.com/article/449907",
+  "https://www.gaitame.com/media/entry/2026/12/31/034032",
+  "https://atpages.jp/tokyo-close-nikkei-61060-record-year-gain-data-desk-2026-12-30/",
+  "https://www.cp24.com/news/money/2026/12/30/us-stocks-slide-for-third-straight-day-as-wall-street-rounds-out-final-days-of-trading-in-2026/",
+  "https://www.koreatimes.co.kr/world/20261231/us-stocks-slide-for-third-straight-day-in-final-days-of-2026",
+  "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
+  "https://thecompanychronicle.com/story/stocks-fall-fed-minutes-two-officials-half-point-hike-december-30-2026",
+  "https://www.fxempire.com/forecasts/article/dow-jones-and-sp-500-tech-selling-deepens-ahead-of-fed-minutes-1656655",
+  "https://jp.investing.com/news/forex-news/article-1800968",
+  "https://www.swissinfo.ch/eng/treasuries-and-dollar-steady-ahead-of-fed-minutes:-markets-wrap/92612489"
+ ]
+}
