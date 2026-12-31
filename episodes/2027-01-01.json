@@ -1,0 +1,61 @@
+{
+ "date": "2027-01-01",
+ "date_en": "Friday, January 1st",
+ "date_ja": "1月1日、金曜日",
+ "title_ja": "NYは4日続落で年越し、イラン報道で原油急騰",
+ "summary_ja": "2026年最後の取引日、ニューヨーク株は4日続落した。アメリカがイランへの攻撃を検討しているとの報道で原油が約6％上がり、10年国債利回りも5.2％前後に上昇した。東京市場は1月4日の月曜日に再開する。",
+ "segments": [
+  {"en": "Happy New Year. Today is the first day of 2027.", "ja": "あけましておめでとうございます。今日は2027年の最初の日です。"},
+  {"en": "Markets in New York and Tokyo are closed today for the holiday.", "ja": "今日はニューヨークも東京も、祝日で市場はお休みです。"},
+  {"en": "So let's look back at the last trading day of 2026 in New York.", "ja": "そこで、ニューヨークの2026年最後の取引日を振り返りましょう。"},
+  {"en": "Stocks fell for the fourth day in a row.", "ja": "株は4日続けて下がりました。"},
+  {"en": "In afternoon trading, the S&P 500 and the Dow were down more than 1 percent.", "ja": "午後の取引で、S&P500とダウは1％以上下がっていました。"},
+  {"en": "The Nasdaq, with many tech companies, fell even more.", "ja": "ハイテク企業が多いナスダックは、さらに大きく下がりました。"},
+  {"en": "The main reason was a sharp jump in oil prices.", "ja": "主な理由は、原油価格の急な上昇でした。"},
+  {"en": "A news report said the U.S. was thinking about new strikes on Iran.", "ja": "アメリカがイランへの新たな攻撃を検討している、という報道がありました。"},
+  {"en": "An official said no decision had been made yet.", "ja": "当局者は、まだ決定はしていないと話しました。"},
+  {"en": "Still, oil prices rose about 6 percent in one day.", "ja": "それでも、原油価格は1日で約6％上がりました。"},
+  {"en": "Brent crude climbed to near 90 dollars a barrel.", "ja": "北海ブレント原油は、1バレル90ドル近くまで上がりました。"},
+  {"en": "Higher oil can push prices up, and that worries the Fed.", "ja": "原油高は物価を押し上げることがあり、それはFRBにとって心配の種です。"},
+  {"en": "The 10-year Treasury yield rose to about 5.2 percent.", "ja": "米10年国債の利回りは、約5.2％に上がりました。"},
+  {"en": "Many investors now expect another Fed rate hike in January.", "ja": "多くの投資家は今、1月にFRBがまた利上げすると見ています。"},
+  {"en": "Chip stocks like Micron and AMD were sold again.", "ja": "マイクロンやAMDなどの半導体株は、また売られました。"},
+  {"en": "But copper stocks jumped.", "ja": "でも銅の関連株は大きく上がりました。"},
+  {"en": "A new 15 percent tariff on imported copper starts today.", "ja": "輸入される銅に15％の関税をかける新しい制度が、今日から始まります。"},
+  {"en": "Copper prices rose about 10 percent, and Freeport shares rose more than 12 percent.", "ja": "銅の価格は約10％上がり、フリーポートの株は12％以上上がりました。"},
+  {"en": "The S&P 500 also lost ground for the fourth month in a row.", "ja": "S&P500は、月ごとに見ても4か月続けて下がりました。"},
+  {"en": "That is its longest monthly losing streak since 2011.", "ja": "月ごとの連続下落としては、2011年以来の長さです。"},
+  {"en": "Even so, the S&P 500 still ended 2026 higher, up around 6 percent.", "ja": "それでも、S&P500は2026年を上昇で終え、上昇率は約6％でした。"},
+  {"en": "The dollar stayed strong, at around 162 yen.", "ja": "ドルは強いままで、162円前後でした。"},
+  {"en": "Now, today's points for the Japanese market.", "ja": "では、今日の日本市場の見どころです。"},
+  {"en": "Tokyo will open again on Monday, January 4th, the first trading day of the year.", "ja": "東京市場は、今年最初の取引日となる1月4日の月曜日に再開します。"},
+  {"en": "Watch oil prices, the yen, and whether chip stocks can recover.", "ja": "原油価格と円、そして半導体株が持ち直せるかに注目です。"}
+ ],
+ "vocab": [
+  {"en": "Happy New Year", "ja": "あけましておめでとう", "example_en": "Happy New Year. Today is the first day of 2027.", "example_ja": "あけましておめでとう。今日は2027年の最初の日だ。"},
+  {"en": "strike", "ja": "攻撃（空爆など）", "example_en": "The U.S. was thinking about new strikes on Iran.", "example_ja": "アメリカはイランへの新たな攻撃を検討していた。"},
+  {"en": "decision", "ja": "決定", "example_en": "No decision had been made yet.", "example_ja": "まだ決定はされていなかった。"},
+  {"en": "barrel", "ja": "バレル（原油の単位）", "example_en": "Brent crude climbed to near 90 dollars a barrel.", "example_ja": "ブレント原油は1バレル90ドル近くまで上がった。"},
+  {"en": "tariff", "ja": "関税", "example_en": "A new tariff on imported copper starts today.", "example_ja": "輸入される銅への新しい関税が今日から始まる。"},
+  {"en": "losing streak", "ja": "連敗、連続の下落", "example_en": "It is the longest monthly losing streak since 2011.", "example_ja": "2011年以来、最も長い月ごとの連続下落だ。"},
+  {"en": "lose ground", "ja": "下がる、値を下げる", "example_en": "The S&P 500 lost ground for the fourth month in a row.", "example_ja": "S&P500は4か月続けて値を下げた。"}
+ ],
+ "practice": [
+  {"q_en": "Why did oil prices jump?", "hint_ja": "アメリカがイランへの新たな攻撃を検討しているという報道。news report と strikes を使って。", "answer_en": "A news report said the U.S. was thinking about new strikes on Iran.", "answer_ja": "アメリカがイランへの新たな攻撃を検討している、という報道がありました。"},
+  {"q_en": "What starts today for copper?", "hint_ja": "輸入される銅への15％の関税。tariff を使って。", "answer_en": "A new 15 percent tariff on imported copper starts today.", "answer_ja": "輸入される銅に15％の関税をかける新しい制度が、今日から始まります。"},
+  {"q_en": "How did the S&P 500 do in 2026?", "hint_ja": "上昇で終え、約6％上がった。ended と higher を使って。", "answer_en": "It still ended 2026 higher, up around 6 percent.", "answer_ja": "2026年を上昇で終え、上昇率は約6％でした。"}
+ ],
+ "sources": [
+  "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html",
+  "https://www.bnnbloomberg.ca/business/2026/12/31/markets-dip-oil-prices-soar-and-us-treasury-yields-rise-to-close-out-a-turbulent-2026/",
+  "https://finance.biggo.com/news/a39620d8-940f-4bb1-bbac-6a9a07a33fe9",
+  "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-31-173925812.html",
+  "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-fall-on-new-years-eve-as-iran-strike-fears-lift-oil/",
+  "https://kalkine.com/news/general-news/us-stocks-sp-500-falls-for-fourth-day-as-oil-jumps-6-on-iran-report-leaving-2026-gain-above-6",
+  "https://www.newslooks.com/u-s-stocks-fall-in-final-2026-session-as-oil-surges-and-treasury-yields-rise/",
+  "https://time.news/500-slides-fourth-bond-yields-year-ends/",
+  "https://americanbazaaronline.com/2026/12/31/wall-street-ends-2026-on-edge-495790/",
+  "https://fx.minkabu.jp/news/388519",
+  "https://fx.minkabu.jp/news/388486"
+ ]
+}
